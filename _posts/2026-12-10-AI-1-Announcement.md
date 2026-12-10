@@ -1,7 +1,7 @@
 ---
 layout: post
 title: AI-1-Announcement
-date: 2026-12-11
+date: 2026-12-10
 categories: [Philosophy,AI]
 tags: [Philosophy,AI]
 ---
